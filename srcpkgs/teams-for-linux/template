@@ -1,6 +1,6 @@
 # Template file for 'teams-for-linux'
 pkgname=teams-for-linux
-version=2.36.0
+version=2.37.0
 revision=1
 archs="x86_64"
 create_wrksrc=yes
@@ -10,7 +10,7 @@ maintainer="Crisis82 <crisis82@users.noreply.github.com>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/IsmaelMartinez/teams-for-linux"
 distfiles="${homepage}/releases/download/v${version}/teams-for-linux_${version}_amd64.deb"
-checksum=c9730aefd189fcf8cf1bd4440e8eee1612406cb179faff77748d47dc2a95662f
+checksum=f7ccd47c414c32a06525d19bd943e90acf393b1ca887002a733b119fa7db5888
 nopie=yes
 nostrip=yes
 
